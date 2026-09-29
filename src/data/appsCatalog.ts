@@ -32,15 +32,24 @@ export type AppCatalogItem = {
 export const appCatalog: AppCatalogItem[] = [
   {
     id: 'automacit',
-    name: 'AutoMacIt',
-    summary: 'A private, native macOS productivity app for saving reusable snippets and automating repetitive work.',
+    name: 'Make It Repeat',
+    summary: 'A private, native macOS productivity app for reusable text, visible workflows, and repeatable routines.',
     ownershipType: 'melken-product',
     deployment: 'internal',
-    primaryActionLabel: 'View AutoMacIt',
+    primaryActionLabel: 'View Make It Repeat',
     product: {
       href: '/automacit',
       external: false,
     },
+    downloads: [
+      {
+        label: 'Download on the Mac App Store',
+        link: {
+          href: 'https://apps.apple.com/us/app/make-it-repeat/id6808589403?mt=12',
+          external: true,
+        },
+      },
+    ],
     support: {
       href: '/automacit/support',
       external: false,

@@ -2,13 +2,13 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'AutoMacIt — Make repetitive work effortless',
+  title: 'Make It Repeat — Turn intentions into routines',
   description:
-    'Save reusable text snippets, add smart fields, and run everyday automations from a private, native macOS app.',
+    'Build repeatable workflows, reuse text, organize routines, and keep personal details private with Make It Repeat.',
   alternates: { canonical: '/automacit' },
   openGraph: {
-    title: 'AutoMacIt — Make repetitive work effortless',
-    description: 'Reusable snippets and practical automations for your Mac.',
+    title: 'Make It Repeat — Turn intentions into routines',
+    description: 'Reusable text, visible workflows, and practical routines in one approachable app.',
     url: '/automacit',
     type: 'website',
   },
@@ -16,14 +16,14 @@ export const metadata: Metadata = {
 
 const features = [
   ['Create once', 'Save text you type repeatedly, organize it into categories, and update it whenever your needs change.'],
-  ['Use it anywhere', 'Copy snippets from AutoMacIt or paste them through macOS Services while working in another app.'],
+  ['Use it anywhere', 'Copy snippets from Make It Repeat or paste them through macOS Services while working in another app.'],
   ['Make it personal', 'Add smart fields for details you use often without storing those details inside every snippet.'],
   ['Automate routine work', 'Build reusable actions for common tasks and launch them without reconstructing the same steps.'],
   ['Keep a backup', 'Export and import your snippets and automations while keeping Keychain-protected information separate.'],
   ['Stay on your Mac', 'Your library is stored locally, with personal information protected by macOS Keychain.'],
 ];
 
-export default function AutoMacItPage() {
+export default function MakeItRepeatPage() {
   return (
     <main className="bg-slate-950 text-white">
       <section className="relative overflow-hidden border-b border-white/10">
@@ -33,10 +33,10 @@ export default function AutoMacItPage() {
             <p className="mb-5 font-mono text-sm uppercase tracking-[0.22em] text-blue-300">Native productivity for macOS</p>
             <h1 className="max-w-3xl text-5xl font-bold tracking-tight sm:text-7xl">Make repetitive work effortless.</h1>
             <p className="mt-7 max-w-2xl text-lg leading-8 text-slate-300 sm:text-xl">
-              AutoMacIt keeps reusable text, smart fields, and practical automations close at hand so you can spend less time repeating yourself.
+              Make It Repeat keeps reusable text, smart fields, and practical workflows close at hand so you can spend less time repeating yourself.
             </p>
             <div className="mt-9 flex flex-wrap gap-4">
-              <span className="rounded-full bg-blue-500 px-6 py-3 font-semibold text-white">Coming to the Mac App Store</span>
+              <a href="https://apps.apple.com/us/app/make-it-repeat/id6808589403?mt=12" target="_blank" rel="noopener noreferrer" className="rounded-full bg-blue-500 px-6 py-3 font-semibold text-white transition hover:bg-blue-400">Download on the Mac App Store</a>
               <Link href="/automacit/support" className="rounded-full border border-white/20 px-6 py-3 font-semibold text-white transition hover:border-blue-300 hover:bg-white/5">
                 Support &amp; help
               </Link>
@@ -75,7 +75,7 @@ export default function AutoMacItPage() {
         <div className="container mx-auto grid gap-12 px-6 py-20 lg:grid-cols-2">
           <div>
             <h2 className="text-3xl font-bold">Private by design</h2>
-            <p className="mt-4 max-w-xl leading-7 text-slate-300">AutoMacIt does not include advertising, analytics, tracking, or telemetry. Your saved library stays on your Mac.</p>
+            <p className="mt-4 max-w-xl leading-7 text-slate-300">Make It Repeat does not include advertising, analytics, tracking, or telemetry. Your saved library stays on your Mac.</p>
           </div>
           <div>
             <h2 className="text-3xl font-bold">Protected where it matters</h2>
@@ -86,7 +86,7 @@ export default function AutoMacItPage() {
 
       <section className="container mx-auto px-6 py-20 text-center">
         <h2 className="text-3xl font-bold">Ready to reclaim the repeated minutes?</h2>
-        <p className="mx-auto mt-5 max-w-2xl text-slate-400">AutoMacIt is fully functional without a subscription. Optional one-time support purchases help fund continued independent development.</p>
+        <p className="mx-auto mt-5 max-w-2xl text-slate-400">Make It Repeat is free and fully functional. Optional one-time support purchases help fund continued independent development without unlocking features.</p>
         <div className="mt-8 flex flex-wrap justify-center gap-5 text-blue-300">
           <Link href="/automacit/support" className="hover:underline">Get support</Link>
           <Link href="/automacit/privacy" className="hover:underline">Read the privacy policy</Link>

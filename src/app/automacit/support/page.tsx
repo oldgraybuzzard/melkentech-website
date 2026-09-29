@@ -2,28 +2,28 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'AutoMacIt Support',
-  description: 'Get help with AutoMacIt for Mac, find answers, and contact Melken TechWork.',
+  title: 'Make It Repeat Support',
+  description: 'Get help with Make It Repeat, find answers, and contact Melken TechWork.',
   alternates: { canonical: '/automacit/support' },
 };
 
 const topics = [
-  ['Where do I begin?', 'Open AutoMacIt Help for the Quick Start guide, popular guides, setup checks, and shortcuts to the app’s main tools.'],
-  ['How do I use a snippet in another app?', 'Copy it from AutoMacIt or assign one of the available macOS Services shortcuts. The in-app Set Up Direct Paste guide walks through the process.'],
+  ['Where do I begin?', 'Open Make It Repeat Help for the Quick Start guide, popular guides, setup checks, and shortcuts to the app’s main tools.'],
+  ['How do I use a snippet in another app?', 'Copy it from Make It Repeat or assign one of the available macOS Services shortcuts. The in-app Set Up Direct Paste guide walks through the process.'],
   ['Where is my information stored?', 'Snippets and automations are stored locally on your Mac. Personal information used by smart fields is protected by macOS Keychain.'],
   ['What is included in a backup?', 'Backups include snippets and automations. Keychain-protected personal information is deliberately excluded.'],
-  ['Does AutoMacIt require a subscription?', 'No. Optional one-time support purchases do not unlock features or create a subscription.'],
-  ['How do I report an issue?', 'Include your macOS version, AutoMacIt version, what you expected, what happened, and steps that reproduce the problem. Do not include private information.'],
+  ['Does Make It Repeat require a subscription?', 'No. Optional one-time support purchases do not unlock features or create a subscription.'],
+  ['How do I report an issue?', 'Include your macOS version, Make It Repeat version, what you expected, what happened, and steps that reproduce the problem. Do not include private information.'],
 ];
 
-export default function AutoMacItSupportPage() {
+export default function MakeItRepeatSupportPage() {
   return (
     <main className="min-h-screen bg-slate-950 text-white">
       <section className="border-b border-white/10 bg-[radial-gradient(circle_at_top,rgba(59,130,246,0.28),transparent_42%)]">
         <div className="container mx-auto px-6 py-24 text-center">
-          <p className="font-mono text-sm uppercase tracking-[0.22em] text-blue-300">AutoMacIt for Mac</p>
+          <p className="font-mono text-sm uppercase tracking-[0.22em] text-blue-300">Make It Repeat</p>
           <h1 className="mt-4 text-5xl font-bold tracking-tight">Support</h1>
-          <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-300">Find a quick answer, report a problem, or tell us what would make AutoMacIt better.</p>
+          <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-300">Find a quick answer, report a problem, or tell us what would make Make It Repeat better.</p>
           <Link href="/contact" className="mt-8 inline-flex rounded-full bg-blue-500 px-6 py-3 font-semibold text-white transition hover:bg-blue-400">Contact support</Link>
         </div>
       </section>
@@ -51,8 +51,8 @@ export default function AutoMacItSupportPage() {
           <div>
             <h2 className="text-2xl font-bold">Helpful links</h2>
             <ul className="mt-4 space-y-3 text-blue-300">
-              <li><Link href="/automacit" className="hover:underline">AutoMacIt overview</Link></li>
-              <li><Link href="/automacit/privacy" className="hover:underline">AutoMacIt privacy policy</Link></li>
+              <li><Link href="/automacit" className="hover:underline">Make It Repeat overview</Link></li>
+              <li><Link href="/automacit/privacy" className="hover:underline">Make It Repeat privacy policy</Link></li>
               <li><Link href="/contact" className="hover:underline">Contact form</Link></li>
             </ul>
           </div>
