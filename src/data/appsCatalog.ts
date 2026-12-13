@@ -12,6 +12,7 @@ export type AppCatalogItem = {
   ownershipType: AppOwnershipType;
   deployment: 'internal' | 'external';
   primaryActionLabel: string;
+  availabilityLabel?: string;
   product: AppLink;
   downloads?: {
     label: string;
@@ -114,6 +115,22 @@ export const appCatalog: AppCatalogItem[] = [
     },
     operatingSystems: ['iOS', 'Android'],
     applicationCategory: 'TravelApplication',
+  },
+  {
+    id: 'productionrunner',
+    name: 'ProductionRunner',
+    summary:
+      'A browser-based production management app that connects remote planners and admins with the shop floor. Plan repeat jobs, access drawings, track quantities and outside processing, and coordinate packing and shipping from one place.',
+    ownershipType: 'melken-product',
+    deployment: 'external',
+    availabilityLabel: 'Pilot Release',
+    primaryActionLabel: 'Visit ProductionRunner',
+    product: {
+      href: 'https://www.getproductionrunner.com',
+      external: true,
+    },
+    operatingSystems: ['Web'],
+    applicationCategory: 'BusinessApplication',
   },
   {
     id: 'aci-member-app',

@@ -10,12 +10,12 @@ const toAbsoluteUrl = (href: string) =>
 export const metadata: Metadata = {
   title: 'Apps',
   description:
-    'Explore Melken TechWork products and client app work, including Make It Repeat and Nulldent for macOS, SafeStop RV, and the ACI Member App.',
+    'Explore Melken TechWork products and client app work, including Make It Repeat and Nulldent for macOS, SafeStop RV, ProductionRunner, and the ACI Member App.',
   alternates: { canonical: '/apps' },
   openGraph: {
     title: 'Apps | Melken TechWork',
     description:
-      'Explore Melken TechWork products and client app work: Make It Repeat, Nulldent, SafeStop RV, and the ACI Member App.',
+      'Explore Melken TechWork products and client app work: Make It Repeat, Nulldent, SafeStop RV, ProductionRunner, and the ACI Member App.',
     url: '/apps',
     type: 'website',
   },
@@ -101,7 +101,7 @@ export default function AppsPage() {
     >
       <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
         <div className="max-w-3xl">
-          <p className="font-mono text-xs uppercase tracking-[0.22em] text-primary dark:text-accent">{availabilityLabel}</p>
+          <p className="font-mono text-xs uppercase tracking-[0.22em] text-primary dark:text-accent">{app.availabilityLabel ?? availabilityLabel}</p>
           <h3 className="mt-3 text-3xl font-bold text-gray-900 dark:text-white sm:text-4xl">{app.name}</h3>
           <p className="mt-4 text-lg leading-8 text-gray-700 dark:text-gray-300">{app.summary}</p>
           {app.ownershipType === 'client-work' && app.attribution && (
