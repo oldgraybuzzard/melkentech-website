@@ -121,9 +121,9 @@ export default function AppsPage() {
             `${app.primaryActionLabel}${app.product.external ? ' (opens external site in a new tab)' : ''}`
           )}
           {app.id === 'productionrunner' && (
-            <a href={app.product.href} target="_blank" rel="noopener noreferrer"
+            <a href="https://www.getproductionrunner.com/login" target="_blank" rel="noopener noreferrer"
               className="text-center font-semibold text-emerald-800 underline underline-offset-4 dark:text-emerald-300">
-              getproductionrunner.com
+              Customer sign in ↗
             </a>
           )}
           <div className="flex flex-wrap gap-4 text-sm text-gray-600 dark:text-gray-300">

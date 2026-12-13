@@ -13,13 +13,13 @@ interface FormStatus {
   message: string;
 }
 
-export default function ContactForm() {
+export default function ContactForm({ initialMessage = '', submitLabel = 'Send Message' }: { initialMessage?: string; submitLabel?: string }) {
   const turnstileSiteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
   const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
   const [formData, setFormData] = useState<FormData>({
     name: '',
     email: '',
-    message: ''
+    message: initialMessage
   });
   const [status, setStatus] = useState<FormStatus>({
     state: 'idle',
@@ -179,11 +179,11 @@ export default function ContactForm() {
           type="submit"
           disabled={status.state === 'submitting'}
           className="w-full flex justify-center py-3 px-4 border border-transparent rounded-md 
-            shadow-sm text-sm font-medium text-white bg-primary 
-            hover:bg-primary-dark focus:outline-none focus:ring-2 focus:ring-offset-2 
+            shadow-sm text-sm font-medium text-white bg-emerald-700
+            hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-offset-2
             focus:ring-primary disabled:opacity-50 disabled:cursor-not-allowed"
         >
-          {status.state === 'submitting' ? 'Sending...' : 'Send Message'}
+          {status.state === 'submitting' ? 'Sending...' : submitLabel}
         </button>
       </div>
 

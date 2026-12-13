@@ -124,10 +124,10 @@ export const appCatalog: AppCatalogItem[] = [
     ownershipType: 'melken-product',
     deployment: 'external',
     availabilityLabel: 'Now Available',
-    primaryActionLabel: 'Visit ProductionRunner',
+    primaryActionLabel: 'Explore ProductionRunner',
     product: {
-      href: 'https://www.getproductionrunner.com',
-      external: true,
+      href: '/productionrunner',
+      external: false,
     },
     operatingSystems: ['Web'],
     applicationCategory: 'BusinessApplication',
