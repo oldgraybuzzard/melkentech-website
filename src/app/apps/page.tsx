@@ -117,8 +117,14 @@ export default function AppsPage() {
             app.product.href,
             app.primaryActionLabel,
             app.product.external,
-            'inline-flex items-center justify-center rounded-full bg-primary px-6 py-3 text-base font-semibold text-white transition-colors hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800',
+            'inline-flex items-center justify-center rounded-full bg-emerald-700 px-6 py-3 text-base font-semibold text-white transition-colors hover:bg-emerald-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800',
             `${app.primaryActionLabel}${app.product.external ? ' (opens external site in a new tab)' : ''}`
+          )}
+          {app.id === 'productionrunner' && (
+            <a href={app.product.href} target="_blank" rel="noopener noreferrer"
+              className="text-center font-semibold text-emerald-800 underline underline-offset-4 dark:text-emerald-300">
+              getproductionrunner.com
+            </a>
           )}
           <div className="flex flex-wrap gap-4 text-sm text-gray-600 dark:text-gray-300">
             {app.support &&

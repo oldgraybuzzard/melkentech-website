@@ -123,7 +123,7 @@ export const appCatalog: AppCatalogItem[] = [
       'A browser-based production management app that connects remote planners and admins with the shop floor. Plan repeat jobs, access drawings, track quantities and outside processing, and coordinate packing and shipping from one place.',
     ownershipType: 'melken-product',
     deployment: 'external',
-    availabilityLabel: 'Pilot Release',
+    availabilityLabel: 'Now Available',
     primaryActionLabel: 'Visit ProductionRunner',
     product: {
       href: 'https://www.getproductionrunner.com',
