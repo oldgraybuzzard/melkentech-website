@@ -26,7 +26,7 @@ const faqs = [
   ['What counts as a location?', 'One physical production facility. Its workstations, TV displays, shifts and remote planners are included in that location subscription. Additional facilities are quoted separately.'],
   ['Do I pay for each operator or TV?', 'No per-user or per-display seat charges for the subscribed location. Give each person their own account for clear accountability and use dedicated display accounts for TVs.'],
   ['Does this replace our ERP?', 'ProductionRunner coordinates shop-floor work alongside your existing systems. ERP references help connect the records; automatic SAP posting and other custom integrations are not included.'],
-  ['What does guided onboarding include?', 'Organization and station setup, assistance with one prepared parts/drawings import, and two training sessions. Extensive data cleanup, custom integrations and additional training are quoted separately.'],
+  ['What does guided onboarding include?', 'Organization setup, assistance with one prepared parts/drawings import, and two training sessions. Station setup is a separate one-time fee. Standard remote station setup covers one operator device and, if used, one station TV player. Hardware, on-site installation, extensive data cleanup, custom integrations and additional training are quoted separately.'],
   ['What about drawings, storage and support?', 'Hosting, updates and standard business-hours support are included. Your written proposal specifies the file-storage allowance, any additional storage charges and support scope before you subscribe. Hardware, internet service and custom development are separate.'],
   ['Can we see it working before subscribing?', 'Yes. Request a demo and tell us about your shop. We will walk through a relevant workflow, confirm the fit and provide a written scope before payment or setup.'],
 ];
@@ -87,11 +87,12 @@ export default function ProductionRunnerPage() {
             <article className="rounded-3xl border border-slate-300 bg-white p-8">
               <h3 className="text-xl font-semibold">Guided onboarding</h3><p className="mt-6"><span className="text-5xl font-bold">$750</span><span className="ml-2 text-slate-600">one time</span></p>
               <p className="mt-4 leading-7 text-slate-600">Start with a working setup and a team that knows what to do next.</p>
-              <ul className="my-7 space-y-3 text-slate-700">{['Organization and station setup', 'One prepared parts/drawings import', 'Two training sessions'].map(item => <li key={item}>✓ {item}</li>)}</ul>
+              <ul className="my-7 space-y-3 text-slate-700">{['Organization setup', 'One prepared parts/drawings import', 'Two training sessions'].map(item => <li key={item}>✓ {item}</li>)}</ul>
+              <p className="mb-4 leading-7 text-slate-700"><strong>One-time station setup: $295 per station.</strong></p>
               <p className="leading-7 text-slate-600">Multiple locations, custom integrations, extensive data cleanup or extra training? We’ll scope those with you.</p>
             </article>
           </div>
-          <p className="mt-6 text-sm leading-6 text-slate-600">Prices in USD; applicable taxes extra. Subscription and onboarding are separate. Storage allowance, additional storage pricing, support scope and service terms are confirmed in your written proposal before purchase. Requesting a demo does not start a subscription or charge your card.</p>
+          <p className="mt-6 text-sm leading-6 text-slate-600">Prices in USD; applicable taxes extra. Subscription, guided onboarding and station setup are priced separately. Storage allowance, additional storage pricing, support scope and service terms are confirmed in your written proposal before purchase. Requesting a demo does not start a subscription or charge your card.</p>
         </div>
       </section>
       <section className="container mx-auto px-6 py-20" aria-labelledby="questions-heading">
