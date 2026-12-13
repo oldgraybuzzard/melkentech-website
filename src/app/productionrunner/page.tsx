@@ -85,14 +85,24 @@ export default function ProductionRunnerPage() {
               <a href="#demo" className={primary}>Get started with a demo</a>
             </article>
             <article className="rounded-3xl border border-slate-300 bg-white p-8">
-              <h3 className="text-xl font-semibold">Guided onboarding</h3><p className="mt-6"><span className="text-5xl font-bold">$750</span><span className="ml-2 text-slate-600">one time</span></p>
-              <p className="mt-4 leading-7 text-slate-600">Start with a working setup and a team that knows what to do next.</p>
-              <ul className="my-7 space-y-3 text-slate-700">{['Organization setup', 'One prepared parts/drawings import', 'Two training sessions'].map(item => <li key={item}>✓ {item}</li>)}</ul>
-              <p className="mb-4 leading-7 text-slate-700"><strong>One-time station setup: $295 per station.</strong></p>
+              <h3 className="text-xl font-semibold">One-time setup</h3>
+              <p className="mt-4 leading-7 text-slate-600">Your total setup cost is the site onboarding fee plus setup for each station we configure.</p>
+              <dl className="mt-6 divide-y divide-slate-200 rounded-xl border border-slate-200 bg-slate-50 px-4 text-slate-900">
+                <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-3">
+                  <dt className="font-semibold">Site onboarding</dt>
+                  <dd className="font-semibold">$750 <span className="font-normal text-slate-600">per location</span></dd>
+                </div>
+                <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 py-3">
+                  <dt className="font-semibold">Station setup</dt>
+                  <dd className="font-semibold">$295 <span className="font-normal text-slate-600">per station</span></dd>
+                </div>
+              </dl>
+              <p className="mt-6 font-semibold text-slate-900">Site onboarding includes:</p>
+              <ul className="mb-7 mt-3 space-y-3 text-slate-700">{['Organization setup', 'One prepared parts/drawings import', 'Two training sessions'].map(item => <li key={item}>✓ {item}</li>)}</ul>
               <p className="leading-7 text-slate-600">Multiple locations, custom integrations, extensive data cleanup or extra training? We’ll scope those with you.</p>
             </article>
           </div>
-          <p className="mt-6 text-sm leading-6 text-slate-600">Prices in USD; applicable taxes extra. Subscription, guided onboarding and station setup are priced separately. Storage allowance, additional storage pricing, support scope and service terms are confirmed in your written proposal before purchase. Requesting a demo does not start a subscription or charge your card.</p>
+          <p className="mt-6 text-sm leading-6 text-slate-600">Prices in USD; applicable taxes extra. The software subscription is separate from the one-time setup charges. Storage allowance, additional storage pricing, support scope and service terms are confirmed in your written proposal before purchase. Requesting a demo does not start a subscription or charge your card.</p>
         </div>
       </section>
       <section className="container mx-auto px-6 py-20" aria-labelledby="questions-heading">
