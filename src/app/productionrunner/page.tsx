@@ -1,13 +1,14 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import ContactForm from '@/components/ContactForm';
 
 export const metadata: Metadata = {
-  title: 'ProductionRunner — From production request to shipment',
+  title: 'ProductionRunner — Keep production moving.',
   description: 'Connect remote planners with your shop floor. ProductionRunner brings job plans, drawings, production tracking and shipping together. From $299 per location per month.',
   alternates: { canonical: '/productionrunner' },
   openGraph: {
-    title: 'ProductionRunner | One shop. One connected workflow.',
+    title: 'ProductionRunner | Keep production moving.',
     description: 'Plan remotely. Keep the floor moving. Know what shipped. Explore per-location pricing and request a demo.',
     url: '/productionrunner',
     type: 'website',
@@ -30,7 +31,7 @@ const faqs = [
   ['What about drawings, storage and support?', 'Hosting, updates and standard business-hours support are included. Your written proposal specifies the file-storage allowance, any additional storage charges and support scope before you subscribe. Hardware, internet service and custom development are separate.'],
   ['Can we see it working before subscribing?', 'Yes. Request a demo and tell us about your shop. We will walk through a relevant workflow, confirm the fit and provide a written scope before payment or setup.'],
 ];
-const primary = 'inline-flex min-h-12 items-center justify-center rounded-xl bg-emerald-700 px-6 py-3 font-semibold text-white hover:bg-emerald-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-400';
+const primary = 'inline-flex min-h-12 items-center justify-center rounded-xl bg-teal-700 px-6 py-3 font-semibold text-white hover:bg-teal-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-400';
 
 export default function ProductionRunnerPage() {
   return (
@@ -43,8 +44,8 @@ export default function ProductionRunnerPage() {
           </div>
           <div className="grid items-center gap-12 py-16 lg:grid-cols-2 lg:py-24">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-widest text-emerald-300">ProductionRunner</p>
-              <h1 className="mt-5 text-4xl font-bold tracking-tight sm:text-6xl">One shop.<br />One connected workflow.</h1>
+              <Image src="/brand/productionrunner/productionrunner-white-full.svg" alt="ProductionRunner. Keep production moving. By Melken TechWork." width={920} height={180} priority className="h-auto w-full max-w-lg" />
+              <h1 className="mt-5 text-4xl font-bold tracking-tight sm:text-6xl">Know what’s moving.<br />Know what’s next.</h1>
               <p className="mt-6 max-w-xl text-xl leading-8 text-slate-300">Plan remotely. Keep the floor moving. Know what shipped.</p>
               <p className="mt-4 max-w-xl leading-7 text-slate-300">Bring production requests, drawings, station work, inspection and shipping together—so your team can spend less time chasing updates and more time making things.</p>
               <div className="mt-8 flex flex-wrap gap-4">
@@ -61,24 +62,24 @@ export default function ProductionRunnerPage() {
                   ['02', 'Produce & track', 'Record progress at each station, including partial runs.'],
                   ['03', 'Inspect & pack', 'Keep acceptance, quantities and related jobs connected.'],
                   ['04', 'Ship & report', 'Record physical departure and see the results.'],
-                ].map(([number, title, detail]) => <li key={number} className="flex gap-4"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-900 text-sm font-bold text-emerald-200">{number}</span><div><h3 className="font-semibold">{title}</h3><p className="mt-1 text-sm leading-6 text-slate-300">{detail}</p></div></li>)}
+                ].map(([number, title, detail]) => <li key={number} className="flex gap-4"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-teal-900 text-sm font-bold text-teal-200">{number}</span><div><h3 className="font-semibold">{title}</h3><p className="mt-1 text-sm leading-6 text-slate-300">{detail}</p></div></li>)}
               </ol>
             </div>
           </div>
         </div>
       </section>
       <section className="container mx-auto px-6 py-20" aria-labelledby="workflow-heading">
-        <p className="text-sm font-semibold uppercase tracking-widest text-emerald-300">Built around the work</p>
+        <p className="text-sm font-semibold uppercase tracking-widest text-teal-300">Built around the work</p>
         <h2 id="workflow-heading" className="mt-4 max-w-3xl text-3xl font-bold sm:text-4xl">From the planner’s desk to the last box out.</h2>
         <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">{features.map(([title, detail]) => <article key={title} className="rounded-2xl border border-slate-700 bg-slate-900 p-7"><h3 className="text-xl font-semibold">{title}</h3><p className="mt-3 leading-7 text-slate-300">{detail}</p></article>)}</div>
       </section>
       <section id="pricing" className="scroll-mt-24 bg-slate-100 px-6 py-20 text-slate-900" aria-labelledby="pricing-heading">
         <div className="mx-auto max-w-5xl">
-          <p className="text-sm font-semibold uppercase tracking-widest text-emerald-800">Simple per-location pricing</p>
+          <p className="text-sm font-semibold uppercase tracking-widest text-teal-800">Simple per-location pricing</p>
           <h2 id="pricing-heading" className="mt-4 text-3xl font-bold sm:text-4xl">Bring the whole shop onboard.</h2>
           <p className="mt-4 max-w-2xl text-lg leading-8 text-slate-600">One location subscription. Individual accounts for your team. No seat charges for operators, planners or TV screens.</p>
           <div className="mt-10 grid gap-6 md:grid-cols-2">
-            <article className="rounded-3xl border-2 border-emerald-700 bg-white p-8">
+            <article className="rounded-3xl border-2 border-teal-700 bg-white p-8">
               <h3 className="text-xl font-semibold">ProductionRunner</h3><p className="mt-6"><span className="text-5xl font-bold">$299</span><span className="ml-2 text-slate-600">/ location / month</span></p>
               <p className="mt-3 text-slate-600">Or $2,990 per location, billed annually. Save $598 compared with 12 monthly payments.</p>
               <ul className="my-7 space-y-3 text-slate-700">{['Core request-to-shipping workflows', 'Remote planner and admin access', 'Individual users and dedicated TV displays', 'Drawing access, build plans and reporting', 'Cloud hosting, updates and standard support'].map(item => <li key={item}>✓ {item}</li>)}</ul>
@@ -100,7 +101,7 @@ export default function ProductionRunnerPage() {
       </section>
       <section id="demo" className="scroll-mt-24 bg-white px-6 py-20 text-slate-900 dark:bg-gray-900 dark:text-white" aria-labelledby="demo-heading">
         <div className="mx-auto grid max-w-5xl gap-12 lg:grid-cols-2">
-          <div><p className="text-sm font-semibold uppercase tracking-widest text-emerald-700 dark:text-emerald-300">Let’s talk about your shop</p><h2 id="demo-heading" className="mt-4 text-3xl font-bold sm:text-4xl">See your workflow in ProductionRunner.</h2><p className="mt-5 text-lg leading-8 text-slate-600 dark:text-slate-300">Tell us what you make, how many locations you have, and where work gets held up. We’ll follow up to arrange a demo and discuss the right setup.</p><p className="mt-5 leading-7 text-slate-600 dark:text-slate-300">Demo → written proposal → subscription → guided setup.</p><p className="mt-8 text-sm text-slate-500 dark:text-slate-400">Please don’t include customer drawings, passwords or confidential order details in this form.</p></div>
+          <div><p className="text-sm font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-300">Let’s talk about your shop</p><h2 id="demo-heading" className="mt-4 text-3xl font-bold sm:text-4xl">See your workflow in ProductionRunner.</h2><p className="mt-5 text-lg leading-8 text-slate-600 dark:text-slate-300">Tell us what you make, how many locations you have, and where work gets held up. We’ll follow up to arrange a demo and discuss the right setup.</p><p className="mt-5 leading-7 text-slate-600 dark:text-slate-300">Demo → written proposal → subscription → guided setup.</p><p className="mt-8 text-sm text-slate-500 dark:text-slate-400">Please don’t include customer drawings, passwords or confidential order details in this form.</p></div>
           <div className="rounded-2xl border border-slate-200 p-6 dark:border-slate-700"><ContactForm submitLabel="Request my demo" initialMessage={"I’d like a ProductionRunner demo.\nCompany: \nNumber of locations: \nWhat we make: \nOur biggest workflow challenge: "} /></div>
         </div>
       </section>
